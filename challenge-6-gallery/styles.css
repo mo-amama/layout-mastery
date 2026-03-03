@@ -1,0 +1,16 @@
+/* ============================================
+   Challenge 6: Photo Gallery (Grid)
+   ============================================
+
+   Goal:
+   3-column gallery. Photo 4 spans 2 columns
+   on the second row.
+
+   Hints:
+   - display: grid
+   - grid-template-columns: repeat(3, 1fr)
+   - grid-column: span 2
+   - gap
+
+   Write your CSS below:
+   ============================================ */

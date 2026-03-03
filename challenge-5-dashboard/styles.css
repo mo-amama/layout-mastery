@@ -1,0 +1,16 @@
+/* ============================================
+   Challenge 5: Dashboard Tiles (Grid)
+   ============================================
+
+   Goal:
+   The featured tile should span 2 rows on the left.
+   Two smaller tiles stack on the right.
+
+   Hints:
+   - display: grid
+   - grid-template-columns
+   - grid-template-rows
+   - grid-row: span 2
+
+   Write your CSS below:
+   ============================================ */

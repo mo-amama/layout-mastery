@@ -1,0 +1,19 @@
+/* ============================================
+   Challenge 3: Holy Grail Layout — Flexbox
+   ============================================
+
+   Goal:
+   Header full width on top. Three columns in the
+   middle (sidebar, main, sidebar). Footer full
+   width on bottom. Main should take the most space.
+
+   Try this with flexbox — notice what feels awkward.
+
+   Hints:
+   - display: flex
+   - flex-direction: column on .page
+   - flex-direction: row on .content
+   - flex on children
+
+   Write your CSS below:
+   ============================================ */
